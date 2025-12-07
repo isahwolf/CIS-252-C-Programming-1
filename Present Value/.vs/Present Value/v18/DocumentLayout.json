@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Class Work\\C# I\\Git Repo\\Present Value\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1BF2B8-5F16-41BD-B597-919789D109F5}|Present Value\\Present Value.csproj|d:\\class work\\c# i\\git repo\\present value\\present value\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1BF2B8-5F16-41BD-B597-919789D109F5}|Present Value\\Present Value.csproj|solutionrelative:present value\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1BF2B8-5F16-41BD-B597-919789D109F5}|Present Value\\Present Value.csproj|D:\\Class Work\\C# I\\Git Repo\\Present Value\\present value\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0A1BF2B8-5F16-41BD-B597-919789D109F5}|Present Value\\Present Value.csproj|solutionrelative:present value\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# I\\Git Repo\\Present Value\\Present Value\\Form1.cs",
+              "RelativeDocumentMoniker": "Present Value\\Form1.cs",
+              "ToolTip": "D:\\Class Work\\C# I\\Git Repo\\Present Value\\Present Value\\Form1.cs",
+              "RelativeToolTip": "Present Value\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T02:06:22.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# I\\Git Repo\\Present Value\\Present Value\\Form1.cs",
+              "RelativeDocumentMoniker": "Present Value\\Form1.cs",
+              "ToolTip": "D:\\Class Work\\C# I\\Git Repo\\Present Value\\Present Value\\Form1.cs",
+              "RelativeToolTip": "Present Value\\Form1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-12-07T02:06:22.733Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

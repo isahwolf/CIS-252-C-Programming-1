@@ -1,0 +1,32 @@
+D:\Class Work\C# 1\Semester Grade\Semester Grade\bin\Debug\net8.0-windows\Semester Grade.exe
+D:\Class Work\C# 1\Semester Grade\Semester Grade\bin\Debug\net8.0-windows\Semester Grade.deps.json
+D:\Class Work\C# 1\Semester Grade\Semester Grade\bin\Debug\net8.0-windows\Semester Grade.runtimeconfig.json
+D:\Class Work\C# 1\Semester Grade\Semester Grade\bin\Debug\net8.0-windows\Semester Grade.dll
+D:\Class Work\C# 1\Semester Grade\Semester Grade\bin\Debug\net8.0-windows\Semester Grade.pdb
+D:\Class Work\C# 1\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester_Grade.Form1.resources
+D:\Class Work\C# 1\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.csproj.GenerateResource.cache
+D:\Class Work\C# 1\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.GeneratedMSBuildEditorConfig.editorconfig
+D:\Class Work\C# 1\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.AssemblyInfoInputs.cache
+D:\Class Work\C# 1\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.AssemblyInfo.cs
+D:\Class Work\C# 1\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.csproj.CoreCompileInputs.cache
+D:\Class Work\C# 1\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.dll
+D:\Class Work\C# 1\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\refint\Semester Grade.dll
+D:\Class Work\C# 1\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.pdb
+D:\Class Work\C# 1\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.genruntimeconfig.cache
+D:\Class Work\C# 1\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\ref\Semester Grade.dll
+D:\Class Work\C# I\Semester Grade\Semester Grade\bin\Debug\net8.0-windows\Semester Grade.exe
+D:\Class Work\C# I\Semester Grade\Semester Grade\bin\Debug\net8.0-windows\Semester Grade.deps.json
+D:\Class Work\C# I\Semester Grade\Semester Grade\bin\Debug\net8.0-windows\Semester Grade.runtimeconfig.json
+D:\Class Work\C# I\Semester Grade\Semester Grade\bin\Debug\net8.0-windows\Semester Grade.dll
+D:\Class Work\C# I\Semester Grade\Semester Grade\bin\Debug\net8.0-windows\Semester Grade.pdb
+D:\Class Work\C# I\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester_Grade.Form1.resources
+D:\Class Work\C# I\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.csproj.GenerateResource.cache
+D:\Class Work\C# I\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.GeneratedMSBuildEditorConfig.editorconfig
+D:\Class Work\C# I\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.AssemblyInfoInputs.cache
+D:\Class Work\C# I\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.AssemblyInfo.cs
+D:\Class Work\C# I\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.csproj.CoreCompileInputs.cache
+D:\Class Work\C# I\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.dll
+D:\Class Work\C# I\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\refint\Semester Grade.dll
+D:\Class Work\C# I\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.pdb
+D:\Class Work\C# I\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\Semester Grade.genruntimeconfig.cache
+D:\Class Work\C# I\Semester Grade\Semester Grade\obj\Debug\net8.0-windows\ref\Semester Grade.dll

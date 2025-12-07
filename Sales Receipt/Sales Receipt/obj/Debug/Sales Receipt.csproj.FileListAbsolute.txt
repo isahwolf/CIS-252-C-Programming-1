@@ -1,0 +1,10 @@
+D:\Class Work\C# 1\Sales Receipt\Sales Receipt\obj\Debug\Sales Receipt.csproj.AssemblyReference.cache
+D:\Class Work\C# 1\Sales Receipt\Sales Receipt\obj\Debug\Sales_Receipt.Form1.resources
+D:\Class Work\C# 1\Sales Receipt\Sales Receipt\obj\Debug\Sales_Receipt.Properties.Resources.resources
+D:\Class Work\C# 1\Sales Receipt\Sales Receipt\obj\Debug\Sales Receipt.csproj.GenerateResource.cache
+D:\Class Work\C# 1\Sales Receipt\Sales Receipt\obj\Debug\Sales Receipt.csproj.CoreCompileInputs.cache
+D:\Class Work\C# 1\Sales Receipt\Sales Receipt\bin\Debug\Sales Receipt.exe.config
+D:\Class Work\C# 1\Sales Receipt\Sales Receipt\bin\Debug\Sales Receipt.exe
+D:\Class Work\C# 1\Sales Receipt\Sales Receipt\bin\Debug\Sales Receipt.pdb
+D:\Class Work\C# 1\Sales Receipt\Sales Receipt\obj\Debug\Sales Receipt.exe
+D:\Class Work\C# 1\Sales Receipt\Sales Receipt\obj\Debug\Sales Receipt.pdb

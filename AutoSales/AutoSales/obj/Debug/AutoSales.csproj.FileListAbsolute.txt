@@ -1,0 +1,40 @@
+C:\Users\Tim\OneDrive\1212\252\exams\Exam4_AutoSales_1212\AutoSales\bin\Debug\AutoSales.exe.config
+C:\Users\Tim\OneDrive\1212\252\exams\Exam4_AutoSales_1212\AutoSales\bin\Debug\AutoSales.exe
+C:\Users\Tim\OneDrive\1212\252\exams\Exam4_AutoSales_1212\AutoSales\bin\Debug\AutoSales.pdb
+C:\Users\Tim\OneDrive\1212\252\exams\Exam4_AutoSales_1212\AutoSales\obj\Debug\AutoSales.csprojAssemblyReference.cache
+C:\Users\Tim\OneDrive\1212\252\exams\Exam4_AutoSales_1212\AutoSales\obj\Debug\AutoSales.Form1.resources
+C:\Users\Tim\OneDrive\1212\252\exams\Exam4_AutoSales_1212\AutoSales\obj\Debug\AutoSales.Properties.Resources.resources
+C:\Users\Tim\OneDrive\1212\252\exams\Exam4_AutoSales_1212\AutoSales\obj\Debug\AutoSales.csproj.GenerateResource.cache
+C:\Users\Tim\OneDrive\1212\252\exams\Exam4_AutoSales_1212\AutoSales\obj\Debug\AutoSales.csproj.CoreCompileInputs.cache
+C:\Users\Tim\OneDrive\1212\252\exams\Exam4_AutoSales_1212\AutoSales\obj\Debug\AutoSales.exe
+C:\Users\Tim\OneDrive\1212\252\exams\Exam4_AutoSales_1212\AutoSales\obj\Debug\AutoSales.pdb
+C:\Users\timbr\OneDrive - swic.edu\252\exams\Exam4_AutoSales_1212\AutoSales\bin\Debug\AutoSales.exe.config
+C:\Users\timbr\OneDrive - swic.edu\252\exams\Exam4_AutoSales_1212\AutoSales\bin\Debug\AutoSales.exe
+C:\Users\timbr\OneDrive - swic.edu\252\exams\Exam4_AutoSales_1212\AutoSales\bin\Debug\AutoSales.pdb
+C:\Users\timbr\OneDrive - swic.edu\252\exams\Exam4_AutoSales_1212\AutoSales\obj\Debug\AutoSales.csproj.AssemblyReference.cache
+C:\Users\timbr\OneDrive - swic.edu\252\exams\Exam4_AutoSales_1212\AutoSales\obj\Debug\AutoSales.Form1.resources
+C:\Users\timbr\OneDrive - swic.edu\252\exams\Exam4_AutoSales_1212\AutoSales\obj\Debug\AutoSales.Properties.Resources.resources
+C:\Users\timbr\OneDrive - swic.edu\252\exams\Exam4_AutoSales_1212\AutoSales\obj\Debug\AutoSales.csproj.GenerateResource.cache
+C:\Users\timbr\OneDrive - swic.edu\252\exams\Exam4_AutoSales_1212\AutoSales\obj\Debug\AutoSales.csproj.CoreCompileInputs.cache
+C:\Users\timbr\OneDrive - swic.edu\252\exams\Exam4_AutoSales_1212\AutoSales\obj\Debug\AutoSales.exe
+C:\Users\timbr\OneDrive - swic.edu\252\exams\Exam4_AutoSales_1212\AutoSales\obj\Debug\AutoSales.pdb
+C:\Users\timbr\OneDrive - swic.edu\252\exams\starters\AutoSales\AutoSales\bin\Debug\AutoSales.exe.config
+C:\Users\timbr\OneDrive - swic.edu\252\exams\starters\AutoSales\AutoSales\bin\Debug\AutoSales.exe
+C:\Users\timbr\OneDrive - swic.edu\252\exams\starters\AutoSales\AutoSales\bin\Debug\AutoSales.pdb
+C:\Users\timbr\OneDrive - swic.edu\252\exams\starters\AutoSales\AutoSales\obj\Debug\AutoSales.csproj.AssemblyReference.cache
+C:\Users\timbr\OneDrive - swic.edu\252\exams\starters\AutoSales\AutoSales\obj\Debug\AutoSales.Form1.resources
+C:\Users\timbr\OneDrive - swic.edu\252\exams\starters\AutoSales\AutoSales\obj\Debug\AutoSales.Properties.Resources.resources
+C:\Users\timbr\OneDrive - swic.edu\252\exams\starters\AutoSales\AutoSales\obj\Debug\AutoSales.csproj.GenerateResource.cache
+C:\Users\timbr\OneDrive - swic.edu\252\exams\starters\AutoSales\AutoSales\obj\Debug\AutoSales.csproj.CoreCompileInputs.cache
+C:\Users\timbr\OneDrive - swic.edu\252\exams\starters\AutoSales\AutoSales\obj\Debug\AutoSales.exe
+C:\Users\timbr\OneDrive - swic.edu\252\exams\starters\AutoSales\AutoSales\obj\Debug\AutoSales.pdb
+D:\Class Work\C# 1\AutoSales\AutoSales\obj\Debug\AutoSales.csproj.AssemblyReference.cache
+D:\Class Work\C# 1\AutoSales\AutoSales\obj\Debug\AutoSales.Form1.resources
+D:\Class Work\C# 1\AutoSales\AutoSales\obj\Debug\AutoSales.Properties.Resources.resources
+D:\Class Work\C# 1\AutoSales\AutoSales\obj\Debug\AutoSales.csproj.GenerateResource.cache
+D:\Class Work\C# 1\AutoSales\AutoSales\obj\Debug\AutoSales.csproj.CoreCompileInputs.cache
+D:\Class Work\C# 1\AutoSales\AutoSales\obj\Debug\AutoSales.exe
+D:\Class Work\C# 1\AutoSales\AutoSales\obj\Debug\AutoSales.pdb
+D:\Class Work\C# 1\AutoSales\AutoSales\bin\Debug\AutoSales.exe.config
+D:\Class Work\C# 1\AutoSales\AutoSales\bin\Debug\AutoSales.exe
+D:\Class Work\C# 1\AutoSales\AutoSales\bin\Debug\AutoSales.pdb

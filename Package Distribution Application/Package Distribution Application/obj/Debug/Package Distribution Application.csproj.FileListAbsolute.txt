@@ -1,0 +1,10 @@
+D:\Class Work\C# 1\Package Distribution Application\Package Distribution Application\bin\Debug\Package Distribution Application.exe.config
+D:\Class Work\C# 1\Package Distribution Application\Package Distribution Application\bin\Debug\Package Distribution Application.exe
+D:\Class Work\C# 1\Package Distribution Application\Package Distribution Application\bin\Debug\Package Distribution Application.pdb
+D:\Class Work\C# 1\Package Distribution Application\Package Distribution Application\obj\Debug\Package Distribution Application.csproj.AssemblyReference.cache
+D:\Class Work\C# 1\Package Distribution Application\Package Distribution Application\obj\Debug\Package_Distribution_Application.Form1.resources
+D:\Class Work\C# 1\Package Distribution Application\Package Distribution Application\obj\Debug\Package_Distribution_Application.Properties.Resources.resources
+D:\Class Work\C# 1\Package Distribution Application\Package Distribution Application\obj\Debug\Package Distribution Application.csproj.GenerateResource.cache
+D:\Class Work\C# 1\Package Distribution Application\Package Distribution Application\obj\Debug\Package Distribution Application.csproj.CoreCompileInputs.cache
+D:\Class Work\C# 1\Package Distribution Application\Package Distribution Application\obj\Debug\Package Distribution Application.exe
+D:\Class Work\C# 1\Package Distribution Application\Package Distribution Application\obj\Debug\Package Distribution Application.pdb

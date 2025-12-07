@@ -1,0 +1,16 @@
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\bin\Debug\net8.0-windows\Calorie Counter.exe
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\bin\Debug\net8.0-windows\Calorie Counter.deps.json
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\bin\Debug\net8.0-windows\Calorie Counter.runtimeconfig.json
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\bin\Debug\net8.0-windows\Calorie Counter.dll
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\bin\Debug\net8.0-windows\Calorie Counter.pdb
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\obj\Debug\net8.0-windows\Calorie_Counter.Form1.resources
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\obj\Debug\net8.0-windows\Calorie Counter.csproj.GenerateResource.cache
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\obj\Debug\net8.0-windows\Calorie Counter.GeneratedMSBuildEditorConfig.editorconfig
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\obj\Debug\net8.0-windows\Calorie Counter.AssemblyInfoInputs.cache
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\obj\Debug\net8.0-windows\Calorie Counter.AssemblyInfo.cs
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\obj\Debug\net8.0-windows\Calorie Counter.csproj.CoreCompileInputs.cache
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\obj\Debug\net8.0-windows\Calorie Counter.dll
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\obj\Debug\net8.0-windows\refint\Calorie Counter.dll
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\obj\Debug\net8.0-windows\Calorie Counter.pdb
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\obj\Debug\net8.0-windows\Calorie Counter.genruntimeconfig.cache
+D:\Class Work\C# 1\Calorie Counter\Calorie Counter\obj\Debug\net8.0-windows\ref\Calorie Counter.dll

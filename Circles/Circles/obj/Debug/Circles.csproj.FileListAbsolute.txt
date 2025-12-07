@@ -1,0 +1,10 @@
+D:\Class Work\C# 1\Circles\Circles\bin\Debug\Circles.exe.config
+D:\Class Work\C# 1\Circles\Circles\bin\Debug\Circles.exe
+D:\Class Work\C# 1\Circles\Circles\bin\Debug\Circles.pdb
+D:\Class Work\C# 1\Circles\Circles\obj\Debug\Circles.csproj.AssemblyReference.cache
+D:\Class Work\C# 1\Circles\Circles\obj\Debug\Circles.Form1.resources
+D:\Class Work\C# 1\Circles\Circles\obj\Debug\Circles.Properties.Resources.resources
+D:\Class Work\C# 1\Circles\Circles\obj\Debug\Circles.csproj.GenerateResource.cache
+D:\Class Work\C# 1\Circles\Circles\obj\Debug\Circles.csproj.CoreCompileInputs.cache
+D:\Class Work\C# 1\Circles\Circles\obj\Debug\Circles.exe
+D:\Class Work\C# 1\Circles\Circles\obj\Debug\Circles.pdb

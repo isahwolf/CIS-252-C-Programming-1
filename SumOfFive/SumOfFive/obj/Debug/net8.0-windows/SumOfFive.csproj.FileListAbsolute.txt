@@ -1,0 +1,16 @@
+D:\Class Work\C# 1\SumOfFive\SumOfFive\bin\Debug\net8.0-windows\SumOfFive.exe
+D:\Class Work\C# 1\SumOfFive\SumOfFive\bin\Debug\net8.0-windows\SumOfFive.deps.json
+D:\Class Work\C# 1\SumOfFive\SumOfFive\bin\Debug\net8.0-windows\SumOfFive.runtimeconfig.json
+D:\Class Work\C# 1\SumOfFive\SumOfFive\bin\Debug\net8.0-windows\SumOfFive.dll
+D:\Class Work\C# 1\SumOfFive\SumOfFive\bin\Debug\net8.0-windows\SumOfFive.pdb
+D:\Class Work\C# 1\SumOfFive\SumOfFive\obj\Debug\net8.0-windows\SumOfFive.Form1.resources
+D:\Class Work\C# 1\SumOfFive\SumOfFive\obj\Debug\net8.0-windows\SumOfFive.csproj.GenerateResource.cache
+D:\Class Work\C# 1\SumOfFive\SumOfFive\obj\Debug\net8.0-windows\SumOfFive.GeneratedMSBuildEditorConfig.editorconfig
+D:\Class Work\C# 1\SumOfFive\SumOfFive\obj\Debug\net8.0-windows\SumOfFive.AssemblyInfoInputs.cache
+D:\Class Work\C# 1\SumOfFive\SumOfFive\obj\Debug\net8.0-windows\SumOfFive.AssemblyInfo.cs
+D:\Class Work\C# 1\SumOfFive\SumOfFive\obj\Debug\net8.0-windows\SumOfFive.csproj.CoreCompileInputs.cache
+D:\Class Work\C# 1\SumOfFive\SumOfFive\obj\Debug\net8.0-windows\SumOfFive.dll
+D:\Class Work\C# 1\SumOfFive\SumOfFive\obj\Debug\net8.0-windows\refint\SumOfFive.dll
+D:\Class Work\C# 1\SumOfFive\SumOfFive\obj\Debug\net8.0-windows\SumOfFive.pdb
+D:\Class Work\C# 1\SumOfFive\SumOfFive\obj\Debug\net8.0-windows\SumOfFive.genruntimeconfig.cache
+D:\Class Work\C# 1\SumOfFive\SumOfFive\obj\Debug\net8.0-windows\ref\SumOfFive.dll

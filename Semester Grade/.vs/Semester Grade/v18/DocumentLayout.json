@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Class Work\\C# I\\Git Repo\\Semester Grade\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE349DE-1344-4AB7-AE3D-55DCECDEC1C0}|Semester Grade\\Semester Grade.csproj|d:\\class work\\c# i\\git repo\\semester grade\\semester grade\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE349DE-1344-4AB7-AE3D-55DCECDEC1C0}|Semester Grade\\Semester Grade.csproj|solutionrelative:semester grade\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE349DE-1344-4AB7-AE3D-55DCECDEC1C0}|Semester Grade\\Semester Grade.csproj|d:\\class work\\c# i\\git repo\\semester grade\\semester grade\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3CE349DE-1344-4AB7-AE3D-55DCECDEC1C0}|Semester Grade\\Semester Grade.csproj|solutionrelative:semester grade\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# I\\Git Repo\\Semester Grade\\Semester Grade\\Form1.cs",
+              "RelativeDocumentMoniker": "Semester Grade\\Form1.cs",
+              "ToolTip": "D:\\Class Work\\C# I\\Git Repo\\Semester Grade\\Semester Grade\\Form1.cs",
+              "RelativeToolTip": "Semester Grade\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T02:06:28.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Class Work\\C# I\\Git Repo\\Semester Grade\\Semester Grade\\Form1.cs",
+              "RelativeDocumentMoniker": "Semester Grade\\Form1.cs",
+              "ToolTip": "D:\\Class Work\\C# I\\Git Repo\\Semester Grade\\Semester Grade\\Form1.cs [Design]",
+              "RelativeToolTip": "Semester Grade\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T02:06:29.203Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

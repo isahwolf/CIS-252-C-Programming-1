@@ -1,0 +1,16 @@
+D:\Class Work\C# 1\GradeStats\GradeStats\bin\Debug\net8.0-windows\GradeStats.exe
+D:\Class Work\C# 1\GradeStats\GradeStats\bin\Debug\net8.0-windows\GradeStats.deps.json
+D:\Class Work\C# 1\GradeStats\GradeStats\bin\Debug\net8.0-windows\GradeStats.runtimeconfig.json
+D:\Class Work\C# 1\GradeStats\GradeStats\bin\Debug\net8.0-windows\GradeStats.dll
+D:\Class Work\C# 1\GradeStats\GradeStats\bin\Debug\net8.0-windows\GradeStats.pdb
+D:\Class Work\C# 1\GradeStats\GradeStats\obj\Debug\net8.0-windows\GradeStats.Form1.resources
+D:\Class Work\C# 1\GradeStats\GradeStats\obj\Debug\net8.0-windows\GradeStats.csproj.GenerateResource.cache
+D:\Class Work\C# 1\GradeStats\GradeStats\obj\Debug\net8.0-windows\GradeStats.GeneratedMSBuildEditorConfig.editorconfig
+D:\Class Work\C# 1\GradeStats\GradeStats\obj\Debug\net8.0-windows\GradeStats.AssemblyInfoInputs.cache
+D:\Class Work\C# 1\GradeStats\GradeStats\obj\Debug\net8.0-windows\GradeStats.AssemblyInfo.cs
+D:\Class Work\C# 1\GradeStats\GradeStats\obj\Debug\net8.0-windows\GradeStats.csproj.CoreCompileInputs.cache
+D:\Class Work\C# 1\GradeStats\GradeStats\obj\Debug\net8.0-windows\GradeStats.dll
+D:\Class Work\C# 1\GradeStats\GradeStats\obj\Debug\net8.0-windows\refint\GradeStats.dll
+D:\Class Work\C# 1\GradeStats\GradeStats\obj\Debug\net8.0-windows\GradeStats.pdb
+D:\Class Work\C# 1\GradeStats\GradeStats\obj\Debug\net8.0-windows\GradeStats.genruntimeconfig.cache
+D:\Class Work\C# 1\GradeStats\GradeStats\obj\Debug\net8.0-windows\ref\GradeStats.dll

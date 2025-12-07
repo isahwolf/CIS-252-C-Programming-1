@@ -1,0 +1,16 @@
+D:\Class Work\C# 1\Car Loan\Car Loan\bin\Debug\net8.0-windows\Car Loan.exe
+D:\Class Work\C# 1\Car Loan\Car Loan\bin\Debug\net8.0-windows\Car Loan.deps.json
+D:\Class Work\C# 1\Car Loan\Car Loan\bin\Debug\net8.0-windows\Car Loan.runtimeconfig.json
+D:\Class Work\C# 1\Car Loan\Car Loan\bin\Debug\net8.0-windows\Car Loan.dll
+D:\Class Work\C# 1\Car Loan\Car Loan\bin\Debug\net8.0-windows\Car Loan.pdb
+D:\Class Work\C# 1\Car Loan\Car Loan\obj\Debug\net8.0-windows\Car_Loan.Form1.resources
+D:\Class Work\C# 1\Car Loan\Car Loan\obj\Debug\net8.0-windows\Car Loan.csproj.GenerateResource.cache
+D:\Class Work\C# 1\Car Loan\Car Loan\obj\Debug\net8.0-windows\Car Loan.GeneratedMSBuildEditorConfig.editorconfig
+D:\Class Work\C# 1\Car Loan\Car Loan\obj\Debug\net8.0-windows\Car Loan.AssemblyInfoInputs.cache
+D:\Class Work\C# 1\Car Loan\Car Loan\obj\Debug\net8.0-windows\Car Loan.AssemblyInfo.cs
+D:\Class Work\C# 1\Car Loan\Car Loan\obj\Debug\net8.0-windows\Car Loan.csproj.CoreCompileInputs.cache
+D:\Class Work\C# 1\Car Loan\Car Loan\obj\Debug\net8.0-windows\Car Loan.dll
+D:\Class Work\C# 1\Car Loan\Car Loan\obj\Debug\net8.0-windows\refint\Car Loan.dll
+D:\Class Work\C# 1\Car Loan\Car Loan\obj\Debug\net8.0-windows\Car Loan.pdb
+D:\Class Work\C# 1\Car Loan\Car Loan\obj\Debug\net8.0-windows\Car Loan.genruntimeconfig.cache
+D:\Class Work\C# 1\Car Loan\Car Loan\obj\Debug\net8.0-windows\ref\Car Loan.dll

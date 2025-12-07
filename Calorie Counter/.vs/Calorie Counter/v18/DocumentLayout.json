@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Class Work\\C# I\\Git Repo\\Calorie Counter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE4B5895-340A-4272-A9BF-64148DAD336A}|Calorie Counter\\Calorie Counter.csproj|d:\\class work\\c# i\\git repo\\calorie counter\\calorie counter\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE4B5895-340A-4272-A9BF-64148DAD336A}|Calorie Counter\\Calorie Counter.csproj|solutionrelative:calorie counter\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE4B5895-340A-4272-A9BF-64148DAD336A}|Calorie Counter\\Calorie Counter.csproj|D:\\Class Work\\C# I\\Git Repo\\Calorie Counter\\calorie counter\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE4B5895-340A-4272-A9BF-64148DAD336A}|Calorie Counter\\Calorie Counter.csproj|solutionrelative:calorie counter\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# I\\Git Repo\\Calorie Counter\\Calorie Counter\\Form1.cs",
+              "RelativeDocumentMoniker": "Calorie Counter\\Form1.cs",
+              "ToolTip": "D:\\Class Work\\C# I\\Git Repo\\Calorie Counter\\Calorie Counter\\Form1.cs",
+              "RelativeToolTip": "Calorie Counter\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T02:06:46.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Class Work\\C# I\\Git Repo\\Calorie Counter\\Calorie Counter\\Form1.cs",
+              "RelativeDocumentMoniker": "Calorie Counter\\Form1.cs",
+              "ToolTip": "D:\\Class Work\\C# 1\\Calorie Counter\\Calorie Counter\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\C# 1\\Calorie Counter\\Calorie Counter\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-12-07T02:06:46.472Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+C:\Users\Tim\OneDrive\1212\252\exams\Chocolates\Chocolates\bin\Debug\Chocolates.exe.config
+C:\Users\Tim\OneDrive\1212\252\exams\Chocolates\Chocolates\bin\Debug\Chocolates.exe
+C:\Users\Tim\OneDrive\1212\252\exams\Chocolates\Chocolates\bin\Debug\Chocolates.pdb
+C:\Users\Tim\OneDrive\1212\252\exams\Chocolates\Chocolates\obj\Debug\Chocolates.csprojAssemblyReference.cache
+C:\Users\Tim\OneDrive\1212\252\exams\Chocolates\Chocolates\obj\Debug\Chocolates.Form1.resources
+C:\Users\Tim\OneDrive\1212\252\exams\Chocolates\Chocolates\obj\Debug\Chocolates.Properties.Resources.resources
+C:\Users\Tim\OneDrive\1212\252\exams\Chocolates\Chocolates\obj\Debug\Chocolates.csproj.GenerateResource.cache
+C:\Users\Tim\OneDrive\1212\252\exams\Chocolates\Chocolates\obj\Debug\Chocolates.csproj.CoreCompileInputs.cache
+C:\Users\Tim\OneDrive\1212\252\exams\Chocolates\Chocolates\obj\Debug\Chocolates.exe
+C:\Users\Tim\OneDrive\1212\252\exams\Chocolates\Chocolates\obj\Debug\Chocolates.pdb
+C:\Users\Tim\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\bin\Debug\Chocolates.exe.config
+C:\Users\Tim\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\bin\Debug\Chocolates.exe
+C:\Users\Tim\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\bin\Debug\Chocolates.pdb
+C:\Users\Tim\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.csprojAssemblyReference.cache
+C:\Users\Tim\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.Form1.resources
+C:\Users\Tim\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.Properties.Resources.resources
+C:\Users\Tim\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.csproj.GenerateResource.cache
+C:\Users\Tim\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.csproj.CoreCompileInputs.cache
+C:\Users\Tim\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.exe
+C:\Users\Tim\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.pdb
+C:\Users\timbr\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\bin\Debug\Chocolates.exe.config
+C:\Users\timbr\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\bin\Debug\Chocolates.exe
+C:\Users\timbr\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\bin\Debug\Chocolates.pdb
+C:\Users\timbr\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.csprojAssemblyReference.cache
+C:\Users\timbr\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.Form1.resources
+C:\Users\timbr\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.Properties.Resources.resources
+C:\Users\timbr\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.csproj.GenerateResource.cache
+C:\Users\timbr\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.csproj.CoreCompileInputs.cache
+C:\Users\timbr\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.exe
+C:\Users\timbr\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.pdb
+C:\Users\student\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\bin\Debug\Chocolates.exe.config
+C:\Users\student\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\bin\Debug\Chocolates.exe
+C:\Users\student\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\bin\Debug\Chocolates.pdb
+C:\Users\student\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.csprojAssemblyReference.cache
+C:\Users\student\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.Form1.resources
+C:\Users\student\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.Properties.Resources.resources
+C:\Users\student\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.csproj.GenerateResource.cache
+C:\Users\student\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.csproj.CoreCompileInputs.cache
+C:\Users\student\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.exe
+C:\Users\student\OneDrive\1212\252\exams\Exam1_Chocolates_1212\Chocolates\obj\Debug\Chocolates.pdb
+C:\Users\timbr\OneDrive - swic.edu\252\starters\Chocolates\Chocolates\bin\Debug\Chocolates.exe.config
+C:\Users\timbr\OneDrive - swic.edu\252\starters\Chocolates\Chocolates\bin\Debug\Chocolates.exe
+C:\Users\timbr\OneDrive - swic.edu\252\starters\Chocolates\Chocolates\bin\Debug\Chocolates.pdb
+C:\Users\timbr\OneDrive - swic.edu\252\starters\Chocolates\Chocolates\obj\Debug\Chocolates.csprojAssemblyReference.cache
+C:\Users\timbr\OneDrive - swic.edu\252\starters\Chocolates\Chocolates\obj\Debug\Chocolates.Form1.resources
+C:\Users\timbr\OneDrive - swic.edu\252\starters\Chocolates\Chocolates\obj\Debug\Chocolates.Properties.Resources.resources
+C:\Users\timbr\OneDrive - swic.edu\252\starters\Chocolates\Chocolates\obj\Debug\Chocolates.csproj.GenerateResource.cache
+C:\Users\timbr\OneDrive - swic.edu\252\starters\Chocolates\Chocolates\obj\Debug\Chocolates.csproj.CoreCompileInputs.cache
+C:\Users\timbr\OneDrive - swic.edu\252\starters\Chocolates\Chocolates\obj\Debug\Chocolates.exe
+C:\Users\timbr\OneDrive - swic.edu\252\starters\Chocolates\Chocolates\obj\Debug\Chocolates.pdb
+D:\Class Work\C# 1\Chocolates\Chocolates\bin\Debug\Chocolates.exe.config
+D:\Class Work\C# 1\Chocolates\Chocolates\bin\Debug\Chocolates.exe
+D:\Class Work\C# 1\Chocolates\Chocolates\bin\Debug\Chocolates.pdb
+D:\Class Work\C# 1\Chocolates\Chocolates\obj\Debug\Chocolates.csproj.AssemblyReference.cache
+D:\Class Work\C# 1\Chocolates\Chocolates\obj\Debug\Chocolates.Form1.resources
+D:\Class Work\C# 1\Chocolates\Chocolates\obj\Debug\Chocolates.Properties.Resources.resources
+D:\Class Work\C# 1\Chocolates\Chocolates\obj\Debug\Chocolates.csproj.GenerateResource.cache
+D:\Class Work\C# 1\Chocolates\Chocolates\obj\Debug\Chocolates.csproj.CoreCompileInputs.cache
+D:\Class Work\C# 1\Chocolates\Chocolates\obj\Debug\Chocolates.exe
+D:\Class Work\C# 1\Chocolates\Chocolates\obj\Debug\Chocolates.pdb

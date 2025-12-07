@@ -1,0 +1,16 @@
+D:\Class Work\C# 1\Present Value\Present Value\bin\Debug\net8.0-windows\Present Value.exe
+D:\Class Work\C# 1\Present Value\Present Value\bin\Debug\net8.0-windows\Present Value.deps.json
+D:\Class Work\C# 1\Present Value\Present Value\bin\Debug\net8.0-windows\Present Value.runtimeconfig.json
+D:\Class Work\C# 1\Present Value\Present Value\bin\Debug\net8.0-windows\Present Value.dll
+D:\Class Work\C# 1\Present Value\Present Value\bin\Debug\net8.0-windows\Present Value.pdb
+D:\Class Work\C# 1\Present Value\Present Value\obj\Debug\net8.0-windows\Present_Value.Form1.resources
+D:\Class Work\C# 1\Present Value\Present Value\obj\Debug\net8.0-windows\Present Value.csproj.GenerateResource.cache
+D:\Class Work\C# 1\Present Value\Present Value\obj\Debug\net8.0-windows\Present Value.GeneratedMSBuildEditorConfig.editorconfig
+D:\Class Work\C# 1\Present Value\Present Value\obj\Debug\net8.0-windows\Present Value.AssemblyInfoInputs.cache
+D:\Class Work\C# 1\Present Value\Present Value\obj\Debug\net8.0-windows\Present Value.AssemblyInfo.cs
+D:\Class Work\C# 1\Present Value\Present Value\obj\Debug\net8.0-windows\Present Value.csproj.CoreCompileInputs.cache
+D:\Class Work\C# 1\Present Value\Present Value\obj\Debug\net8.0-windows\Present Value.dll
+D:\Class Work\C# 1\Present Value\Present Value\obj\Debug\net8.0-windows\refint\Present Value.dll
+D:\Class Work\C# 1\Present Value\Present Value\obj\Debug\net8.0-windows\Present Value.pdb
+D:\Class Work\C# 1\Present Value\Present Value\obj\Debug\net8.0-windows\Present Value.genruntimeconfig.cache
+D:\Class Work\C# 1\Present Value\Present Value\obj\Debug\net8.0-windows\ref\Present Value.dll
